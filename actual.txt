@@ -1,0 +1,220 @@
+MAZE_ESCAPE
+MAP
+###########
+#P..#....E#
+#.#.#.###.#
+#.#..D....#
+#.###.###.#
+#K....#...#
+###########
+KEYS 0
+STEPS 0
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#P#.#.###.#
+#.#..D....#
+#.###.###.#
+#K....#...#
+###########
+KEYS 0
+STEPS 1
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#P#..D....#
+#.###.###.#
+#K....#...#
+###########
+KEYS 0
+STEPS 2
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#P###.###.#
+#K....#...#
+###########
+KEYS 0
+STEPS 3
+STATUS RUNNING
+COMMAND
+EVENT KEY_COLLECTED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#.###.###.#
+#P....#...#
+###########
+KEYS 1
+STEPS 4
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#.###.###.#
+#.P...#...#
+###########
+KEYS 1
+STEPS 5
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#.###.###.#
+#..P..#...#
+###########
+KEYS 1
+STEPS 6
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#.###.###.#
+#...P.#...#
+###########
+KEYS 1
+STEPS 7
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#.###.###.#
+#....P#...#
+###########
+KEYS 1
+STEPS 8
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..D....#
+#.###P###.#
+#.....#...#
+###########
+KEYS 1
+STEPS 9
+STATUS RUNNING
+COMMAND
+EVENT DOOR_OPENED
+MAP
+###########
+#...#....E#
+#.#.#.###.#
+#.#..P....#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 10
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#....E#
+#.#.#P###.#
+#.#.......#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 11
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#P...E#
+#.#.#.###.#
+#.#.......#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 12
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#.P..E#
+#.#.#.###.#
+#.#.......#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 13
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#..P.E#
+#.#.#.###.#
+#.#.......#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 14
+STATUS RUNNING
+COMMAND
+EVENT MOVED
+MAP
+###########
+#...#...PE#
+#.#.#.###.#
+#.#.......#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 15
+STATUS RUNNING
+COMMAND
+EVENT WON
+MAP
+###########
+#...#....P#
+#.#.#.###.#
+#.#.......#
+#.###.###.#
+#.....#...#
+###########
+KEYS 0
+STEPS 16
+STATUS WON
